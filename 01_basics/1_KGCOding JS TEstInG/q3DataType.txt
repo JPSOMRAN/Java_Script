@@ -1,0 +1,7 @@
+2. Primitive Data TypesEvery piece of basic data in JavaScript falls into one of these core types:
+Type                    What it represents                              Example
+String          Text (wrapped in "" "", ' ', or ` `)                 "Hello World"
+Number          Integers and decimals (no separate float type)       42, 19.99, -5
+Boolean         Logical true or false (used for conditions)          true, false
+Undefined       A variable declared without a value yet,             let score;
+Null            Intentionally empty or ""nothing here"""             let currentUser = null;
