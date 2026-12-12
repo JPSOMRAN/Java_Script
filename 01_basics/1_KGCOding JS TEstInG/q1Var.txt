@@ -1,0 +1,9 @@
+1. Variables: Storing Data
+A variable is a named container in your computer's memory. In modern JavaScript, 
+you have two keywords to create them:
+const (Constant): Use this 90% of the time. Once you assign a value, you cannot 
+reassign it.
+let: Use this only when the value needs to change later (like a game score, a 
+shopping cart count, or a loop counter).
+(Note: You may see var in old tutorials. Never use it in modern code—it causes 
+scoping bugs.)
